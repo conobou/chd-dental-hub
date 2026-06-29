@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | CHD Dental Hub Chandigarh | Contact Us</title>
+    <meta name="description" content="Book an appointment online with CHD Dental Hub Chandigarh. Find our phone number, email, clinic address in Sector 17-C, business hours, and location map. Free dental consults available.">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+       STICKY NAVIGATION HEADER
+       ========================================== -->
+    <header class="header-wrapper" id="main-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo.png" alt="CHD Dental Hub Logo" class="logo-img">
+                <div class="logo-text">
+                    CHD DENTAL HUB
+                    <span>TRUSTED ORAL HEALTHCARE</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </nav>
+            
+            <div class="nav-cta">
+                <a href="contact.html" class="btn btn-primary btn-sm">
+                    <i class="fa-regular fa-calendar-check btn-icon"></i> Book Appointment
+                </a>
+            </div>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==========================================
+       PAGE BANNER
+       ========================================== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Contact &amp; Bookings</h1>
+            <p>Schedule your clinical visit, request a call back from our doctors, or get directions to our Sector 17-C Chandigarh clinic.</p>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       CONTACT LAYOUT
+       ========================================== -->
+    <section class="section section-bg">
+        <div class="container contact-layout">
+            <!-- Left: Info panel -->
+            <div class="contact-info-panel">
+                <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2>Plan Your Visit To CHD Dental Hub</h2>
+                </div>
+                
+                <!-- Card 1: Phone -->
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-info-details">
+                        <h4>Phone Number</h4>
+                        <p style="margin-bottom: 0.25rem;"><a href="tel:+919876543210" style="font-weight: 600; color: var(--primary);">+91 98765 43210</a> (Appointment Desk)</p>
+                        <p><a href="tel:+919876543211" style="font-weight: 500;">+91 98765 43211</a> (Emergency Line)</p>
+                    </div>
+                </div>
+                
+                <!-- Card 2: Address -->
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-info-details">
+                        <h4>Clinic Address</h4>
+                        <p>SCO 120-121, First Floor, Sector 17-C, Chandigarh, 160017</p>
+                        <p style="font-size: 0.85rem; color: var(--dark-muted); margin-top: 0.25rem;">(Located opposite the Fountain Park, near the central plaza shopping complex)</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Business Hours -->
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+                    <div class="contact-info-details" style="width: 100%;">
+                        <h4>Working Hours</h4>
+                        <div class="hours-grid">
+                            <div class="hours-row">
+                                <span>Monday - Saturday</span>
+                                <span>9:00 AM - 8:00 PM</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Sunday</span>
+                                <span>10:00 AM - 2:00 PM</span>
+                            </div>
+                            <div class="hours-row" style="border: none;">
+                                <span>Emergency Call Care</span>
+                                <span style="color: var(--accent);">24/7 Available</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right: Appointment Booking Form Card -->
+            <div class="booking-form-card">
+                <h3>Schedule Appointment</h3>
+                <p>Fill out the form below to request a time slot. We will confirm your visit in 15 minutes.</p>
+                
+                <form id="appointment-booking-form">
+                    <div class="form-grid">
+                        <!-- Full Name -->
+                        <div class="form-group form-group-full" id="group-name">
+                            <label for="book-name">Full Name *</label>
+                            <input type="text" id="book-name" class="form-control" placeholder="Enter your name" required autocomplete="name">
+                            <span class="form-error-msg">Please enter a valid name.</span>
+                        </div>
+                        
+                        <!-- Mobile Number -->
+                        <div class="form-group" id="group-phone">
+                            <label for="book-phone">Mobile Number *</label>
+                            <input type="tel" id="book-phone" class="form-control" placeholder="10-digit phone number" required autocomplete="tel">
+                            <span class="form-error-msg">Please enter a valid 10-digit Indian number.</span>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="form-group" id="group-email">
+                            <label for="book-email">Email Address</label>
+                            <input type="email" id="book-email" class="form-control" placeholder="yourname@gmail.com" autocomplete="email">
+                            <span class="form-error-msg">Please enter a valid email.</span>
+                        </div>
+                        
+                        <!-- Service Type -->
+                        <div class="form-group" id="group-service">
+                            <label for="book-service">Select Service *</label>
+                            <select id="book-service" class="form-control" required>
+                                <option value="" disabled selected>Choose a treatment</option>
+                                <option value="General Dentistry">General Dentistry</option>
+                                <option value="Dental Cleaning">Dental Cleaning (Scaling)</option>
+                                <option value="Teeth Whitening">Teeth Whitening</option>
+                                <option value="Dental Implants">Dental Implants</option>
+                                <option value="Root Canal Treatment">Root Canal Treatment (RCT)</option>
+                                <option value="Braces and Aligners">Braces &amp; Clear Aligners</option>
+                                <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                                <option value="Smile Makeover">Smile Makeover</option>
+                                <option value="Crowns and Bridges">Dental Crowns &amp; Bridges</option>
+                                <option value="Tooth Extraction">Tooth Extraction</option>
+                                <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+                                <option value="Emergency Dental Care">Emergency Dental Care</option>
+                            </select>
+                            <span class="form-error-msg">Please select a service.</span>
+                        </div>
+                        
+                        <!-- Preferred Date -->
+                        <div class="form-group" id="group-date">
+                            <label for="book-date">Preferred Date *</label>
+                            <input type="date" id="book-date" class="form-control" required>
+                            <span class="form-error-msg">Please select a future date.</span>
+                        </div>
+
+                        <!-- Special Notes -->
+                        <div class="form-group form-group-full" id="group-notes">
+                            <label for="book-notes">Special Notes or Symptoms (Optional)</label>
+                            <textarea id="book-notes" class="form-control" rows="3" placeholder="Tell us if you have pain, swollen gums, or request a specific time slot..."></textarea>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <i class="fa-regular fa-paper-plane btn-icon"></i> Confirm Booking Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       GOOGLE MAP EMBED
+       ========================================== -->
+    <section class="map-section" id="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m12!1d3429.832262947118!2d76.78254217641065!3d30.73787728543477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fed0a68d06b3f%3A0xc367623910c410!2sSector%2017%2C%20Chandigarh!5e0!3m2!1sen!2sin!4v1687400000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <!-- ==========================================
+       FOOTER
+       ========================================== -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col footer-about">
+                <a href="index.html" class="logo-link" style="margin-bottom: 1.5rem;">
+                    <img src="assets/images/logo.png" alt="CHD Dental Hub Logo" class="logo-img">
+                    <div class="logo-text" style="color: var(--white);">
+                        CHD DENTAL HUB
+                        <span style="color: rgba(255, 255, 255, 0.6);">TRUSTED ORAL HEALTHCARE</span>
+                    </div>
+                </a>
+                <p>CHD Dental Hub is a premium multi-specialty dental clinic located in the heart of Chandigarh, dedicated to delivering patient-centric, high-quality, sterile dental treatments.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Dental Services</a></li>
+                    <li><a href="contact.html">Book Appointment</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col footer-links">
+                <h4>Core Treatments</h4>
+                <ul>
+                    <li><a href="services.html#implants">Dental Implants</a></li>
+                    <li><a href="services.html#rct">Root Canal (RCT)</a></li>
+                    <li><a href="services.html#ortho">Clear Aligners &amp; Braces</a></li>
+                    <li><a href="services.html#cosmetic">Smile Makeover</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col footer-contact">
+                <h4>Contact Details</h4>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>SCO 120-121, First Floor,<br>Sector 17-C, Chandigarh, 160017</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>info@chddentalhub.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 CHD Dental Hub. All Rights Reserved. Designed for Trust &amp; Care.</p>
+            <p>Serving Chandigarh, Mohali, Panchkula, Zirakpur, and nearby Tricity areas.</p>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+       FLOATING STICKY WIDGETS
+       ========================================== -->
+    <div class="sticky-widgets">
+        <a href="https://wa.me/919876543210" class="sticky-btn sticky-whatsapp" target="_blank" aria-label="WhatsApp Appointment Booking">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="contact.html" class="sticky-btn sticky-appointment" aria-label="Book Appointment Form">
+            <i class="fa-regular fa-calendar-check"></i>
+        </a>
+    </div>
+
+    <!-- ==========================================
+       SUCCESS MODAL
+       ========================================== -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content">
+            <div class="modal-icon"><i class="fa-solid fa-check"></i></div>
+            <h3>Request Received!</h3>
+            <p id="success-modal-text">Your appointment request has been submitted successfully. Our Chandigarh coordinator will call you back within 15 minutes.</p>
+            <button class="btn btn-primary" id="close-modal-btn" style="width: 100%;">Done</button>
+        </div>
+    </div>
+
+    <!-- Main JavaScript File -->
+    <script src="app.js"></script>
+    <script>
+        // Pre-select service from URL params
+        const urlParams = new URLSearchParams(window.location.search);
+        const serviceSelect = document.getElementById('book-service');
+        const serviceParam = urlParams.get('service');
+        if (serviceParam && serviceSelect) {
+            // Find option and select it
+            for (let i = 0; i < serviceSelect.options.length; i++) {
+                if (serviceSelect.options[i].value === serviceParam) {
+                    serviceSelect.options[i].selected = true;
+                    break;
+                }
+            }
+        }
+    </script>
+</body>
+</html>
